@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "year": 2010,
+    "poster": "https://m.media-amazon.com/images/I/51kzP1c1L7L._AC_.jpg",
+    "description": "A thief who steals corporate secrets through dream-sharing technology is given the task of planting an idea into a CEO's mind."
+  },
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "year": 2014,
+    "poster": "https://m.media-amazon.com/images/I/71yR8IZq1oL._AC_SY679_.jpg",
+    "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival."
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "poster": "https://m.media-amazon.com/images/I/51k0qa5F1xL._AC_.jpg",
+    "description": "Batman faces the Joker, a criminal mastermind who wants to create chaos in Gotham City."
+  }
+]
